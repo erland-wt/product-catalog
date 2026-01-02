@@ -4,6 +4,9 @@
 A React-based product catalog application featuring search, category filtering,
 pagination, and performance optimization using React Hooks.
 
+## Live Demo
+https://product-catalog-vqv7.vercel.app/
+
 ## Features
 - Fetch products from API
 - Search & category filtering
